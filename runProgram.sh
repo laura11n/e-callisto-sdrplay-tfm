@@ -26,6 +26,8 @@ cleanup() {
 # Configure the handler for Ctrl+C
 trap cleanup SIGINT
 
+#------------------------ CAMBIAR ----------------------
+
 # Load the firmware
 # ARP adapted to the RX-888 MK II
 echo "INFO: Loading RX-888 MK II firmware..."
@@ -44,6 +46,9 @@ cd $originalPath/install_files/rx888_test
 done
 sleep 1
 cd $originalPath
+
+#------------------------ CAMBIAR -----------------------
+
 
 # Load the configuration and scheduler files
 parameter_file='config.cfg'  # Configuration file name
